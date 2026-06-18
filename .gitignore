@@ -1,0 +1,20 @@
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+
+# 输出结果（数据文件不传）
+output/
+
+# 原始数据（绝对不能传）
+*.json
+*.csv
+*.xlsx
+
+# IDE 配置
+.vscode/
+.idea/
+
+# Windows 系统文件
+Thumbs.db
+desktop.ini
